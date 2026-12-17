@@ -1,0 +1,49 @@
+Your text is: 
+Language is one of the most fascinating aspects of human communication. It allows people to express their thoughts, share emotions, and exchange information. Every language has its own structure, vocabulary, and grammatical rules.
+
+--- BASIC STATISTICS ---
+The total number of words :  33
+Total characters :  230
+Characters without spaces :  198
+
+--- LETTER ANALYSIS ---
+Vowels:  76
+Consonants:  115
+
+--- WORD FREQUENCY ---
+language : 2
+is : 1
+one : 1
+of : 2
+the : 1
+most : 1
+fascinating : 1
+aspects : 1
+human : 1
+communication : 1
+it : 1
+allows : 1
+people : 1
+to : 1
+express : 1
+their : 1
+thoughts : 1
+share : 1
+emotions : 1
+and : 2
+exchange : 1
+information : 1
+every : 1
+has : 1
+its : 1
+own : 1
+structure : 1
+vocabulary : 1
+grammatical : 1
+rules : 1
+
+ ---Average word length---
+
+Average word length: 38.2
+
+===== ANALYSIS COMPLETE =====
