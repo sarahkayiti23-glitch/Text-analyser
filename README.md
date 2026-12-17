@@ -32,12 +32,5 @@ The project explores text processing and computational linguistics through simpl
 analyser.py
 
 
-## Future Improvements
-- Lexical diversity analysis.
-- Stopword removal.
-- Parts-of-speech analysis.
-- Sentiment analysis.
-- Visualisation of word frequencies.
-
 ## Author
 A Language Sciences student interested in computational linguistics, NLP and Artificial Intelligence.
