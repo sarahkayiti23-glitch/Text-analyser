@@ -18,9 +18,9 @@ The project explores text processing and computational linguistics through simpl
 
 ## Project Structure
 - `analyser.py`: Main analysis program.
-- `examples/`: Sample texts.
-- `results/`: Generated analysis results.
-- `requirements.txt`: Project dependencies.
+- `sample_text.txt`: Sample texts.
+- `analysis_example.txt`: Generated analysis results.
+
 
 ## How to Run
 
